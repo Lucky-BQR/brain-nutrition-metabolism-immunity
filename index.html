@@ -319,6 +319,9 @@ body {
   border-top: 1px solid var(--border);
   background: var(--bg-subtle);
   flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
 }
 .pdf-dl-btn-side {
   display: flex;
@@ -339,6 +342,19 @@ body {
 .pdf-dl-btn-side:hover {
   transform: translateY(-1px);
   box-shadow: 0 5px 14px rgba(13, 148, 136, 0.38);
+}
+.pdf-dl-btn-side.secondary {
+  background: var(--bg-card);
+  color: var(--text-strong);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  font-size: 12.5px;
+  padding: 8px 12px;
+}
+.pdf-dl-btn-side.secondary:hover {
+  border-color: #0D9488;
+  color: #0D9488;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.16);
 }
 
 /* ==================== MAIN AREA ==================== */
@@ -1491,6 +1507,7 @@ mark.hl-hit {
 
     <div class="sidebar-footer">
       <a class="pdf-dl-btn-side" href="./大脑营养代谢与免疫_全彩精装图文讲义.pdf" download>⬇️ 下载全彩精装 PDF（106页）</a>
+      <a class="pdf-dl-btn-side secondary" href="./大脑营养代谢与免疫_高清精修讲义.pdf" download>📄 下载原版手写精修 PDF（77页）</a>
     </div>
   </aside>
 
@@ -1507,7 +1524,8 @@ mark.hl-hit {
         <button class="tool-btn hide-sm" id="btn-font-dec" title="缩小字号">A-</button>
         <button class="tool-btn hide-sm" id="btn-font-inc" title="放大字号">A+</button>
         <button class="tool-btn" id="btn-theme" title="切换暗色/亮色主题">🌙 暗色</button>
-        <a class="tool-btn primary" href="./大脑营养代谢与免疫_全彩精装图文讲义.pdf" download>⬇️ PDF</a>
+        <a class="tool-btn hide-sm" href="./大脑营养代谢与免疫_高清精修讲义.pdf" download title="下载原版手写笔记高清扫描精修 PDF（77页）">📄 原版PDF</a>
+        <a class="tool-btn primary" href="./大脑营养代谢与免疫_全彩精装图文讲义.pdf" download title="下载全彩矢量精装图文 PDF（106页）">⬇️ 全彩PDF</a>
       </div>
     </header>
 
@@ -1530,6 +1548,7 @@ mark.hl-hit {
       <button class="hero-btn hero-btn-glass" id="btn-hero-all">📚 全书通览模式</button>
       <button class="hero-btn hero-btn-glass" data-open-section="appendix">⚡ 直达抗衰与补剂速查表</button>
       <a class="hero-btn hero-btn-glass" href="./大脑营养代谢与免疫_全彩精装图文讲义.pdf" download>⬇️ 下载全彩 PDF (106页)</a>
+      <a class="hero-btn hero-btn-glass" href="./大脑营养代谢与免疫_高清精修讲义.pdf" download>📄 原版手写精修 PDF (77页)</a>
     </div>
     <div class="hero-stats">
       <div class="hero-stat"><div class="hero-stat-val">8+1</div><div class="hero-stat-lbl">全彩主题章 + 速查总表</div></div>
